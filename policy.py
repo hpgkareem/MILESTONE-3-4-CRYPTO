@@ -1,0 +1,7 @@
+SUITE = "DHE-2048 / RSA-PSS-SHA256 / AES-256-GCM / HKDF-SHA256"
+MIN_RSA_BITS = 2048
+MIN_DH_BITS = 2048
+ALLOWED_HASHES = ["sha256", "sha384", "sha512"]
+FORBIDDEN_NAMES = ["DES", "3DES", "RC4", "MD5", "SHA1", "SHA-1", "ECB"]
+FORBIDDEN_CODE = ["import DES", "MODE_ECB", "TripleDES", "ARC4", "hashlib.md5", "hashlib.sha1", "md5(", "sha1("]
+ROTATE_AFTER = 3
